@@ -1,0 +1,11 @@
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+name: sandbox-netpol
+# Same shape as the sandbox, but without kindnet so a CNI that enforces NetworkPolicy (Cilium) can be installed.
+nodes:
+  - role: control-plane
+  - role: worker
+  - role: worker
+networking:
+  apiServerAddress: "127.0.0.1"
+  disableDefaultCNI: true

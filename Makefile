@@ -49,3 +49,6 @@ ci: cluster-up platform-apply app-deploy test
 destroy-all: app-delete platform-destroy cluster-down
 
 cleanup: destroy-all
+
+# KCNA / practice sandbox targets (see docs/sandbox.md)
+include mk/sandbox.mk

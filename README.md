@@ -52,6 +52,9 @@ curl -H "Host: demo.localtest.me" http://localhost:8080/
 helm upgrade --install demo-app helm/app -n apps-dev --create-namespace --set image.repository=myrepo/web --set ingress.host=myapp.localtest.me
 ```
 
+## Practice sandbox (KCNA and general learning)
+A disposable multi-node cluster, five labs mapped to the KCNA domains, and a quiz/mock-exam tool. See [docs/sandbox.md](docs/sandbox.md) or run `make sb-help`.
+
 ## Cleanup
 ```sh
 make destroy-all  # uninstall release, destroy platform components, and delete the kind cluster
